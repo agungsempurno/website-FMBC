@@ -1,0 +1,44 @@
+{
+  "therapists": [
+    {
+      "name": "Bidan Farah Riyadi",
+      "role": "Founder & Head Therapist",
+      "photo": "/asset/therapist farah.jpg"
+    },
+    {
+      "name": "Bidan Lala",
+      "role": "Spesialis Mom Treatment",
+      "photo": "/asset/therapist  Lala.jpg"
+    },
+    {
+      "name": "Bidan Shelvi",
+      "role": "Spesialis Baby Spa",
+      "photo": "/asset/therapist shelvi.jpg"
+    },
+    {
+      "name": "Bidan Sukma",
+      "role": "Newborn Care Specialist",
+      "photo": "/asset/therapist sukma.jpg"
+    },
+    {
+      "name": "Bidan Rilla",
+      "role": "Kids Haircut & Treatment",
+      "photo": "/asset/therapist rilla.jpg"
+    },
+    {
+      "name": "Bidan Putri",
+      "role": "Kids Haircut & Treatment",
+      "photo": "/asset/therapist putri.jpg"
+    },
+    {
+      "name": "Therapist Tika",
+      "role": "Gentle Touch Expert",
+      "photo": "/asset/therapist tika.jpg"
+    },
+    {
+      "name": "Therapist Yaya",
+      "role": "Healing Touch",
+      "photo": "/asset/therapist yaya.jpg"
+    }
+  ]
+}

@@ -1,0 +1,1061 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farah Mom & Baby Care</title>
+    <link rel="icon" type="image/png" href="/asset/logo1.png" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+
+  <body class="loading">
+    <!-- Loading Spinner -->
+    <div id="pageLoader">
+      <div class="loader-content">
+        <!-- Logo -->
+        <div class="loader-logo-wrapper">
+          <img
+            src="asset/logo.png"
+            alt="FMBC Logo"
+            class="loader-logo"
+            onerror="this.style.display = 'none'"
+          />
+        </div>
+
+        <!-- Baby Footprints Animation -->
+        <div class="footprints-loader">
+          <div class="walking-path"></div>
+
+          <!-- Left Footprint -->
+          <div class="footprint left">
+            <div class="toe"></div>
+            <div class="toe"></div>
+            <div class="toe"></div>
+            <div class="foot-sole"></div>
+          </div>
+
+          <!-- Right Footprint -->
+          <div class="footprint right">
+            <div class="toe"></div>
+            <div class="toe"></div>
+            <div class="toe"></div>
+            <div class="foot-sole"></div>
+          </div>
+        </div>
+
+        <!-- Loading Text -->
+        <p class="loader-text">
+          Menyiapkan kenyamanan<span class="loading-dots"
+            ><span>.</span><span>.</span><span>.</span></span
+          >
+        </p>
+        <p class="loader-subtext">Sentuhan lembut, kasih sayang hangat</p>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#"><img src="asset/logo.png" alt="" /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Layanan Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#facility">Fasilitas</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#location">Lokasi</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Promotion Popup -->
+    <div
+      id="promoPopup"
+      class="position-fixed top-0 start-0 w-100 h-100 d-none"
+      style="
+        background: rgba(0, 0, 0, 0.65);
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+      "
+    >
+      <div class="position-relative" style="max-width: 500px; width: 95%">
+        <!-- Tombol Tutup -->
+        <button
+          type="button"
+          onclick="
+            document.getElementById('promoPopup').classList.add('d-none')
+          "
+          class="position-absolute bg-transparent border-0 text-black fs-1 fw-bold"
+          style="
+            top: 10px;
+            right: 20px;
+            z-index: 10;
+            text-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+            line-height: 1;
+            padding: 0;
+            outline: none;
+            cursor: pointer;
+          "
+          onmouseover="this.style.transform = 'scale(1.3)'"
+          onmouseout="this.style.transform = 'scale(1)'"
+        >
+          ×
+        </button>
+
+        <!-- Gambar Promosi  -->
+        <img
+          id="promoImg"
+          src="asset/promo 17-21 november 2025.jpg"
+          alt="Poster promo"
+          class="img-fluid rounded-4 shadow-lg"
+          style="width: 100%; height: auto"
+        />
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <section id="home" class="hero fade-in">
+      <div class="container">
+        <h1>Sentuhan Lembut, Kasih Sayang Hangat</h1>
+        <p>
+          Farah Mom & Baby Care menghadirkan perawatan terbaik bagi ibu dan bayi
+          Anda.
+        </p>
+        <a
+          href="https://wa.me/628128415338?text=Hallo%20admin,%20saya__(Nama)%20dari__%20(lokasi%20rumah)%20mau
+%20reservasi_(di%20klinik%20FMBC%20/%20dirumah%20saya)%20treatment_%20tanggal__%20jam_%20.%20Apakah%20bisa?%20"
+          class="btn btn-main"
+          ><i class="fab fa-whatsapp">&nbsp;</i>Pesan Sekarang</a
+        >
+      </div>
+    </section>
+
+    <!-- Our Services -->
+    <section id="services" class="fade-in">
+      <h2 class="section-title">Layanan Kami</h2>
+      <p class="subtitle">
+        Perawatan profesional untuk ibu dan bayi dengan sentuhan kasih sayang
+      </p>
+      <div class="container">
+        <div class="row g-4 justify-content-center">
+          <!-- Card 1: Baby Treatment -->
+          <div class="col-md-6 col-lg-3">
+            <div
+              class="card h-100 d-flex flex-column rounded-3 border-0 shadow-sm"
+              style="background: linear-gradient(135deg, #fff 0%, #fffaf5 100%)"
+            >
+              <img
+                src="asset/treatment/baby_massage.JPG"
+                class="card-img-top rounded-top-3"
+                alt="Baby Treatment"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column flex-grow-1 p-4">
+                <h5 class="card-title text-center fw-bold text-dark mb-3">
+                  Baby Treatment
+                </h5>
+                <p class="card-text flex-grow-1 text-muted small">
+                  Perawatan khusus bayi 0–12 bulan: Baby Massage, Baby Spa, Kids
+                  Bubble Bath, Body Mask, Tindik Telinga & Hair Cut untuk
+                  relaksasi & perkembangan motorik optimal.
+                </p>
+                <div class="mt-auto text-center">
+                  <a
+                    href="our-services.html#baby"
+                    class="btn btn-service w-100 rounded-pill py-2 fw-semibold"
+                    >Lihat Detail</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Kids Treatment -->
+          <div class="col-md-6 col-lg-3">
+            <div
+              class="card h-100 d-flex flex-column rounded-3 border-0 shadow-sm"
+              style="background: linear-gradient(135deg, #fff 0%, #fffaf5 100%)"
+            >
+              <img
+                src="asset/treatment/kid_massage.JPG"
+                class="card-img-top rounded-top-3"
+                alt="Kids Treatment"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column flex-grow-1 p-4">
+                <h5 class="card-title text-center fw-bold text-dark mb-3">
+                  Kids Treatment
+                </h5>
+                <p class="card-text flex-grow-1 text-muted small">
+                  Layanan anak 1–10 tahun: Pediatric Medical Massage, Bubble
+                  Bath, Body Mask — menjaga kesehatan & kreativ itas si kecil.
+                </p>
+                <div class="mt-auto text-center">
+                  <a
+                    href="our-services.html#kids"
+                    class="btn btn-service w-100 rounded-pill py-2 fw-semibold"
+                    >Lihat Detail</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Mom Treatment -->
+          <div class="col-md-6 col-lg-3">
+            <div
+              class="card h-100 d-flex flex-column rounded-3 border-0 shadow-sm"
+              style="background: linear-gradient(135deg, #fff 0%, #fffaf5 100%)"
+            >
+              <img
+                src="asset/treatment/mom_lactation_massage.JPG"
+                class="card-img-top rounded-top-3"
+                alt="Mom Treatment"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column flex-grow-1 p-4">
+                <h5 class="card-title text-center fw-bold text-dark mb-3">
+                  Mom Treatment
+                </h5>
+                <p class="card-text flex-grow-1 text-muted small">
+                  Lactation Massage, Postpartum Massage, Totok Wajah & Masker
+                  Wajah, Body Scrub — pemulihan pasca melahirkan yang nyaman &
+                  penuh kasih sayang.
+                </p>
+                <div class="mt-auto text-center">
+                  <a
+                    href="our-services.html#mom"
+                    class="btn btn-service w-100 rounded-pill py-2 fw-semibold"
+                    >Lihat Detail</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Pregnancy Treatment -->
+          <div class="col-md-6 col-lg-3">
+            <div
+              class="card h-100 d-flex flex-column rounded-3 border-0 shadow-sm"
+              style="background: linear-gradient(135deg, #fff 0%, #fffaf5 100%)"
+            >
+              <img
+                src="asset/treatment/senam_hamil.JPG"
+                class="card-img-top rounded-top-3"
+                alt="Pregnancy Treatment"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="card-body d-flex flex-column flex-grow-1 p-4">
+                <h5 class="card-title text-center fw-bold text-dark mb-3">
+                  Pregnancy Treatment
+                </h5>
+                <p class="card-text flex-grow-1 text-muted small">
+                  Pregnancy Massage, Prenatal Gentle Yoga, Senam Hamil, Totok
+                  Wajah & Body Scrub — persiapan persalinan yang sehat &
+                  menyenangkan (13–41 minggu).
+                </p>
+                <div class="mt-auto text-center">
+                  <a
+                    href="our-services.html#yoga"
+                    class="btn btn-service w-100 rounded-pill py-2 fw-semibold"
+                    >Lihat Detail</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- tentang kami -->
+    <section
+      id="about"
+      class="fade-in py-5 py-md-6"
+      style="background-color: #fff; overflow: hidden"
+    >
+      <div class="container">
+        <!-- HEADLINE -->
+        <div class="text-center mb-5">
+          <h2 class="section-title display-5 fw-bold">Tentang Kami</h2>
+          <p class="subtitle lead text-muted mx-auto" style="max-width: 650px">
+            Klinik perawatan Ibu & Anak modern dengan sentuhan hangat dan
+            standar medis terbaik.
+          </p>
+        </div>
+
+        <div class="row align-items-center gy-5">
+          <!-- LEFT TEXT -->
+          <div class="col-lg-6 order-lg-1 order-1">
+            <h3
+              class="fw-bold mb-3"
+              style="color: var(--terracotta); font-size: 1.8rem"
+            >
+              Layanan Premium untuk Ibu & Buah Hati
+            </h3>
+
+            <p
+              class="text-muted mb-3"
+              style="line-height: 1.8; font-size: 1.05rem"
+            >
+              Berdiri sejak 2020, Farah Mom & Baby Care hadir untuk memenuhi
+              kebutuhan perawatan ibu dan anak yang aman, nyaman, dan berbasis
+              medis.
+            </p>
+
+            <p
+              class="text-muted mb-4"
+              style="line-height: 1.8; font-size: 1.05rem"
+            >
+              Dengan tim bidan bersertifikat, fasilitas modern, serta perawatan
+              yang penuh ketenangan, kami telah dipercaya ribuan keluarga di
+              Bogor.
+            </p>
+
+            <!-- STAT BOX -->
+            <div class="row g-4 mt-4 text-center">
+              <div class="col-4 col-md-4">
+                <h2
+                  class="fw-bold"
+                  style="color: var(--terracotta); font-size: 2.2rem; margin: 0"
+                >
+                  5+
+                </h2>
+                <p class="text-muted small mb-0">Tahun Berpengalaman</p>
+              </div>
+              <div class="col-4 col-md-4">
+                <h2
+                  class="fw-bold"
+                  style="color: var(--terracotta); font-size: 2.2rem; margin: 0"
+                >
+                  400+
+                </h2>
+                <p class="text-muted small mb-0">Klien per Bulan</p>
+              </div>
+              <div class="col-4 col-md-4">
+                <h2
+                  class="fw-bold"
+                  style="
+                    color: var(--terracotta);
+                    font-size: 1.6rem;
+                    margin: 0;
+                    line-height: 1.2;
+                  "
+                >
+                  Bogor
+                </h2>
+                <p class="text-muted small mb-0">Jangkauan Homecare</p>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <a
+                href="tentang-kami.html"
+                class="btn btn-main btn-lg shadow-sm"
+                style="padding: 0.8rem 2.4rem; border-radius: 50px"
+              >
+                Lihat lebih Detail
+              </a>
+            </div>
+          </div>
+
+          <!-- RIGHT PHOTO -->
+          <div class="col-lg-6 order-lg-2 order-2 text-center px-0 px-md-3">
+            <img
+              src="asset/foto_about.JPG"
+              alt="Klinik FMBC"
+              class="img-fluid rounded-4 shadow-lg"
+              style="max-width: 100%; height: auto; object-fit: cover"
+              onerror="this.src = 'asset/parallax.JPG'"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- Social Proof -->
+        <div class="text-center mt-5">
+          <div
+            class="bg-white rounded-4 shadow-sm p-4 d-inline-block w-100"
+            style="max-width: 100%"
+          >
+            <p class="mb-3 text-muted"><strong>Dipercaya oleh:</strong></p>
+            <div
+              class="d-flex flex-wrap justify-content-center gap-4 align-items-center"
+            >
+              <div class="text-center">
+                <a
+                  href="https://www.instagram.com/fmbc.id?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                  class="small mb-0 text-muted fw-bold"
+                  style="text-decoration: none"
+                  ><i class="fab fa-instagram text-terracotta fa-2x mb-2"></i>
+                  <p class="small mb-0 text-muted">15K+ Followers</p></a
+                >
+              </div>
+              <div class="vr d-none d-md-block" style="background: #ddd"></div>
+              <div class="text-center">
+                <a
+                  href="https://www.google.com/maps/place/Farah+Mom+%26+Baby+Care/@-6.5734668,106.8151839,17z/data=!4m8!3m7!1s0x2e69c7af22222a4f:0x48364330a34b7e88!8m2!3d-6.5734668!4d106.8177588!9m1!1b1!16s%2Fg%2F11swcc9w4z?entry=ttu"
+                  class="small mb-0 text-muted fw-bold"
+                  style="text-decoration: none"
+                >
+                  <i class="fas fa-star text-terracotta fa-2x mb-2"></i>
+                  <p>Google Rating 5.0/5.0 dari 700+</p>
+                </a>
+              </div>
+              <div class="vr d-none d-md-block" style="background: #ddd"></div>
+              <div class="text-center">
+                <a
+                  href="tentang-kami.html#list-therapist"
+                  class="small mb-0 text-muted fw-bold"
+                  style="text-decoration: none"
+                  ><i class="fas fa-certificate text-terracotta fa-2x mb-2"></i>
+                  <p class="small mb-0 text-muted">Terapis Bersertifikat</p></a
+                >
+              </div>
+              <div class="vr d-none d-md-block" style="background: #ddd"></div>
+              <div class="text-center">
+                <i class="fas fa-handshake text-terracotta fa-2x mb-2"></i>
+                <p class="small mb-0 text-muted fw-bold">
+                  Trusted Brand Partners
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Partner Brands Slider -->
+        <div class="text-center mt-5">
+          <h4 class="fw-bold display-6 mb-4" style="color: var(--terracotta)">
+            Partner Brand Kami
+          </h4>
+          <div class="partner-slider-container">
+            <div class="partner-slider-track">
+              <!-- Set pertama logo -->
+              <div class="partner-logo-item">
+                <img src="asset/Alfagift.jpg" alt="Alfagift" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Beyondly.png" alt="Beyondly" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Biodef.jpg" alt="Biodef" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Doodle.jpg" alt="Doodle" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Milna.png" alt="Milna" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/pigeon.jpg" alt="Pigeon" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Rigo Baby.jpg" alt="Rigo Baby" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img
+                  src="asset/Rumah Aqiqah.png"
+                  alt="Rumah Aqiqah"
+                  loading="lazy"
+                />
+              </div>
+              <!-- Duplikat untuk infinite loop -->
+              <div class="partner-logo-item">
+                <img src="asset/Alfagift.jpg" alt="Alfagift" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Beyondly.png" alt="Beyondly" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Biodef.jpg" alt="Biodef" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Doodle.jpg" alt="Doodle" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Milna.png" alt="Milna" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/pigeon.jpg" alt="Pigeon" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img src="asset/Rigo Baby.jpg" alt="Rigo Baby" loading="lazy" />
+              </div>
+              <div class="partner-logo-item">
+                <img
+                  src="asset/Rumah Aqiqah.png"
+                  alt="Rumah Aqiqah"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities  -->
+    <section id="facility" class="fade-in">
+      <h2 class="section-title">Fasilitas Kami</h2>
+      <p class="subtitle">
+        Nyaman, hangat, dan didesain khusus untuk Ibu & Si Kecil
+      </p>
+      <div class="container">
+        <div class="accordion" id="fasilitasAccordion">
+          <!-- 1. Ruang Perawatan Ibu -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#fac1"
+              >
+                <i class="fa-solid fa-bed me-2 text-terracotta"></i> Ruang
+                Perawatan Ibu
+              </button>
+            </h2>
+            <div
+              id="fac1"
+              class="accordion-collapse collapse"
+              data-bs-parent="#fasilitasAccordion"
+            >
+              <div class="accordion-body">
+                Didesain dengan suasana tenang dan aroma relaksasi yang
+                menenangkan, Mom Room di Farah Mom & Baby Care menjadi tempat
+                terbaik untuk melepas penat. Kami menyediakan dua ruangan privat
+                yang nyaman dan personal. Nikmati berbagai perawatan eksklusif
+                untuk ibu, mulai dari Mom Serenity Massage, Lactation Massage
+                (Pijat Laktasi), hingga Foot Spa yang membantu tubuh kembali
+                segar dan rileks. Semua dilakukan dalam suasana bersih, tenang,
+                dan penuh ketenangan agar setiap ibu merasa
+                dimanjakan sepenuhnya.
+                <img src="asset/mom_treatment_room.jpg" alt="Ruang Perawatan Ibu" />
+              </div>
+            </div>
+          </div>
+
+          <!-- area kid massage -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#fac5"
+              >
+                <i class="fa-solid fa-bed me-2 text-terracotta"></i>
+                Ruang Kids Massage
+              </button>
+            </h2>
+            <div
+              id="fac5"
+              class="accordion-collapse collapse"
+              data-bs-parent="#fasilitasAccordion"
+            >
+              <div class="accordion-body">
+                Di rancang untuk kenyamanan dan di sediakan mainan untuk
+                anak-anak
+                <img
+                  src="asset/area_kid_massage.jpg"
+                  alt="area kid massage"
+                  class="mt-3"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Area Baby Spa -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#fac2"
+              >
+                <i class="fa-solid fa-bed me-2 text-terracotta"></i> Ruang Baby
+                Massage
+              </button>
+            </h2>
+            <div
+              id="fac2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#fasilitasAccordion"
+            >
+              <div class="accordion-body">
+                Dirancang dengan suasana hangat dan tenang, menciptakan
+                pengalaman pijat yang nyaman.
+                <img src="asset/baby spa area.jpg " alt="Area Baby Spa" />
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Ruang Laktasi -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#fac3"
+              >
+                <i class="fa-solid fa-chair me-2 text-terracotta"></i> Ruang
+                Menyusui
+              </button>
+            </h2>
+            <div
+              id="fac3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#fasilitasAccordion"
+            >
+              <div class="accordion-body">
+                Ruang Laktasi nyaman dan privat. Ibu dapat berdiskusi langsung
+                dengan bidan atau terapis profesional kami.
+                <img src="asset/ruang_menyusui.jpg" alt="Ruang Laktasi" />
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Kolam Baby (Hydrotherapy) -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#fac4"
+              >
+                <i class="fa-solid fa-water-ladder me-2 text-terracotta"></i>
+                Ruang Baby Spa
+              </button>
+            </h2>
+            <div
+              id="fac4"
+              class="accordion-collapse collapse"
+              data-bs-parent="#fasilitasAccordion"
+            >
+              <div class="accordion-body">
+                Dilengkapi kolam air hangat steril dan peralatan berstandar
+                khusus, Baby Spa di Farah Mom & Baby Care membantu relaksasi
+                sekaligus stimulasi motorik si kecil. Tersedia pelampung leher
+                dan pinggang berstandar SNI, memastikan keamanan dan kenyamanan
+                selama sesi berlangsung. Suasana hangat dan tenang menjadikan
+                setiap momen spa penuh keceriaan dan kedekatan antara
+                ibu dan buah hati.
+                <img
+                  src="asset/kolam_renang.JPG"
+                  alt="Kolam Baby Hydrotherapy"
+                  class="mt-3"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Ruang Tunggu -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#fac6"
+              >
+                <i class="fa-solid fa-couch me-2 text-terracotta"></i>
+                Ruang Tunggu
+              </button>
+            </h2>
+            <div
+              id="fac6"
+              class="accordion-collapse collapse"
+              data-bs-parent="#fasilitasAccordion"
+            >
+              <div class="accordion-body">
+                Ruang tunggu yang nyaman dan ramah keluarga di Farah Mom & Baby
+                Care dilengkapi dengan kursi empuk, area bermain kecil untuk
+                bayi. Suasana tenang membantu ibu dan si kecil menunggu dengan
+                rileks sebelum memulai sesi perawatan.
+                <img
+                  src="asset/ruang_tunggu.jpg"
+                  alt="Ruang Tunggu Nyaman"
+                  class="mt-3"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Frontliner -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#fac7"
+              >
+                <i class="fa-solid fa-user-tie me-2 text-terracotta"></i>
+                Ruang Frontliner
+              </button>
+            </h2>
+            <div
+              id="fac7"
+              class="accordion-collapse collapse"
+              data-bs-parent="#fasilitasAccordion"
+            >
+              <div class="accordion-body">
+                Tim frontliner kami yang ramah dan profesional siap menyambut
+                Anda dengan senyuman hangat. Dilatih khusus untuk menangani
+                kebutuhan ibu hamil dan menyusui, mereka akan memberikan
+                informasi lengkap serta panduan layanan untuk pengalaman terbaik
+                di Farah Mom & Baby Care.
+                <img
+                  src="asset/frontliner.JPG"
+                  alt="Tim Frontliner Ramah"
+                  class="mt-3"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. Studio Yoga -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#fac8"
+              >
+                <i class="fa-solid fa-person-rays me-2 text-terracotta"></i>
+                Ruang Senam Hamil & Prenatal Gentle Yoga
+              </button>
+            </h2>
+            <div
+              id="fac8"
+              class="accordion-collapse collapse"
+              data-bs-parent="#fasilitasAccordion"
+            >
+              <div class="accordion-body">
+                Dengan instruktur bersertifikat yang memandu kelas. Matras
+                berkualitas, musik relaksasi, dan ruangan luas mendukung latihan
+                yang aman, meningkatkan kekuatan fisik serta kesejahteraan
+                emosional.
+                <img
+                  src="asset/ruang_yoga.JPG"
+                  alt="Studio Yoga untuk Ibu"
+                  class="mt-3"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="fade-in">
+      <div class="location-ornament">
+        <i class="fa-solid fa-map-location-dot"></i>
+      </div>
+      <div class="container location-content">
+        <div class="location-hero">
+          <h2>📍 Hadir di Jantung Kota Bogor yang Asri</h2>
+          <p>
+            Berlokasi strategis di pusat Kota Bogor, dekat Kebun Raya dan mudah
+            dijangkau dari seluruh area Jabodetabek. Selain layanan di outlet,
+            Farah Mom & Baby Care juga menyediakan layanan
+            <strong>home treatment dengan</strong>
+            jangkauan hingga 15 KM dari lokasi kami, agar bunda bisa tetap
+            nyaman dirawat di rumah✨
+          </p>
+        </div>
+        <div class="location-box">
+          <div class="location-map-container">
+            <iframe
+              class="location-map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.123456789012!2d106.7890123!3d-6.595039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e4b0b0b0b0%3A0x1234567890abcdef!2sJl.%20Pandu%20Raya%20No.3%2C%20Tegal%20Gundil%2C%20Kec.%20Bogor%20Utara%2C%20Kota%20Bogor%2C%20Jawa%20Barat%2016107!5e0!3m2!1sen!2sid!4v1731300000000!5m2!1sen!2sid"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Lokasi Farah Mom & Baby Care"
+            ></iframe>
+          </div>
+          <div class="location-info">
+            <div class="info-item">
+              <i class="fas fa-map-marker-alt location-icon"></i>
+              <h6 class="info-title">Alamat Klinik</h6>
+              <p class="info-text">
+                Ruko Nusa Indah, Jl. Pandu Raya No. 3<br />
+                Tegal Gundil, Bogor Utara<br />
+                Kota Bogor, Jawa Barat 16107
+              </p>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-clock location-icon"></i>
+              <h6 class="info-title">Jam Buka</h6>
+              <p class="info-text">
+                Setiap Hari: 09:00 - 17:00 WIB<br />
+                <small>Fleksibel sesuai jadwal bunda</small>
+              </p>
+            </div>
+            <div class="info-item">
+              <i class="fas fa-phone location-icon"></i>
+              <h6 class="info-title">Kontak Cepat</h6>
+              <p class="info-text">
+                Telp: +62 812-8415-338<br />
+                WhatsApp: <a href="https://wa.me/628128415338">Chat Sekarang</a>
+              </p>
+            </div>
+          </div>
+          <div style="text-align: center; margin-bottom: 1.5rem">
+            <a
+              href="https://www.google.com/maps/dir/?api=1&destination=Jl.+Pandu+Raya+No.+3,+Bogor"
+              target="_blank"
+              class="btn-directions"
+              style="text-decoration: none"
+            >
+              <i class="fas fa-directions me-2"></i>Dapatkan Arah (Google Maps)
+            </a>
+            <a
+              href="https://waze.com/ul?q=Jl.+Pandu+Raya+No.+3,+Bogor"
+              target="_blank"
+              class="btn-directions"
+              style="
+                background: linear-gradient(135deg, #d95a40, #c4452a);
+                text-decoration: none;
+              "
+            >
+              <i class="fab fa-waze me-2"></i>Dapatkan Arah (Waze)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="margin-top: 5rem">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- Logo & Deskripsi -->
+          <div class="col-lg-4 col-md-6">
+            <div class="d-flex align-items-center mb-3">
+              <img
+                src="asset/logo.png"
+                alt="Farah Mom & Baby Care"
+                height="45"
+              />
+            </div>
+            <p
+              class="text-muted small"
+              style="color: var(--warm-gray) !important"
+            >
+              Sentuhan lembut dan kasih sayang hangat untuk ibu & bayi
+              tercinta.<br />
+              Perawatan profesional dengan hati di jantung Kota Bogor.
+            </p>
+            <div class="d-flex gap-3 mt-3">
+              <a
+                href="https://www.instagram.com/fmbc.id/"
+                class="text-terracotta fs-4 transition-all"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a
+                href="mailto:homecarebidanfarah@gmail.com"
+                class="text-terracotta fs-4 transition-all"
+                ><i class="fas fa-envelope"></i
+              ></a>
+              <a
+                href="https://www.tiktok.com/@fmbc.id"
+                class="text-terracotta fs-4 transition-all"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-lg-2 col-md-6 col-sm-6 footer-col">
+            <h6 class="fw-bold text-terracotta mb-3">Menu</h6>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="#home" class="footer-link">Beranda</a>
+              </li>
+              <li class="mb-2">
+                <a href="#about" class="footer-link">Tentang Kami</a>
+              </li>
+              <li class="mb-2">
+                <a href="#facility" class="footer-link">Fasilitas</a>
+              </li>
+              <li class="mb-2">
+                <a href="#services" class="footer-link">Treatment</a>
+              </li>
+              <li class="mb-2">
+                <a href="#location" class="footer-link">Lokasi</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kontak -->
+          <div class="col-lg-3 col-md-6 footer-col">
+            <h6 class="fw-bold text-terracotta mb-3">Hubungi Kami</h6>
+
+            <p class="small mb-2" style="color: var(--warm-gray)">
+              <i class="fas fa-map-marker-alt text-terracotta me-2"></i>
+              Jl. Pandu Raya No.3, Tegal Gundil<br />Bogor Utara, Kota Bogor
+              16107
+            </p>
+
+            <p class="small mb-2" style="color: var(--warm-gray)">
+              <i class="fas fa-phone text-terracotta me-2"></i> +62 812-8415-338
+            </p>
+
+            <!-- Baris Email (baru) -->
+            <p class="small mb-2" style="color: var(--warm-gray)">
+              <i class="fas fa-envelope text-terracotta me-2"></i>
+              <a
+                href="mailto:homecarebidanfarah@gmail.com"
+                class="text-decoration-none"
+                style="color: var(--warm-gray); transition: color 0.3s"
+              >
+                homecarebidanfarah@gmail.com
+              </a>
+            </p>
+
+            <p class="small mb-3" style="color: var(--warm-gray)">
+              <i class="fab fa-whatsapp text-terracotta me-2"></i> Chat Langsung
+            </p>
+
+            <a
+              href="https://wa.me/628128415338?text=Hallo%20admin,%20saya__(Nama)%20dari__%20(lokasi%20rumah)%20mau
+%20reservasi_(di%20klinik%20FMBC%20/%20dirumah%20saya)%20treatment_%20tanggal__%20jam_%20.%20Apakah%20bisa?%20"
+              class="btn btn-main btn-sm wa-footer-btn"
+            >
+              <i class="fab fa-whatsapp me-1"></i> Pesan Sekarang
+            </a>
+          </div>
+        </div>
+
+        <hr class="my-4" style="border-color: rgba(226, 114, 91, 0.2)" />
+
+        <!-- Copyright di tengah (responsive) -->
+        <div
+          class="text-center small"
+          style="color: var(--warm-gray); padding-bottom: 1rem"
+        >
+          © 2025 Farah Mom & Baby Care. All rights reserved.<br />
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+
+    <div class="float-btn">
+      <a
+        href="https://wa.me/628128415338?text=Hallo%20admin,%20saya__(Nama)%20dari__%20(lokasi%20rumah)%20mau
+%20reservasi_(di%20klinik%20FMBC%20/%20dirumah%20saya)%20treatment_%20tanggal__%20jam_%20.%20Apakah%20bisa?%20Saya%20dapat%20kontak%20ini%20dari%20https://farahmombabycare.com"
+        class="wa-fab"
+        target="_blank"
+      >
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Navbar scroll effect
+      window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".navbar");
+        if (window.scrollY > 50) navbar.classList.add("scrolled");
+        else navbar.classList.remove("scrolled");
+      });
+
+      // Fade-in scroll animation
+      const fadeEls = document.querySelectorAll(".fade-in");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("show");
+          });
+        },
+        { threshold: 0.2 },
+      );
+      fadeEls.forEach((el) => observer.observe(el));
+
+      // Load promo from Decap CMS; keep local fallback if unavailable
+      fetch("/content/promo.json", { cache: "no-cache" })
+        .then((response) => response.ok ? response.json() : Promise.reject())
+        .then((promo) => {
+          const image = document.getElementById("promoImg");
+          if (image && promo.image) image.src = promo.image;
+          return promo.active !== false;
+        })
+        .catch(() => true)
+        .then((show) => {
+          if (show) setTimeout(() => document.getElementById("promoPopup").classList.remove("d-none"), 1000);
+        });
+
+      document
+        .getElementById("promoPopup")
+        .addEventListener("click", function (e) {
+          if (e.target === this) {
+            this.classList.add("d-none");
+          }
+        });
+
+      // Hide loader when page is fully loaded
+      window.addEventListener("load", function () {
+        const loader = document.getElementById("pageLoader");
+        const body = document.body;
+
+        // Minimum loading time 1.5 seconds for better UX
+        setTimeout(function () {
+          loader.classList.add("hidden");
+          body.classList.remove("loading");
+
+          // Remove loader from DOM after transition
+          setTimeout(function () {
+            loader.style.display = "none";
+          }, 600);
+        }, 1500);
+      });
+    </script>
+  </body>
+</html>

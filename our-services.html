@@ -1,0 +1,1826 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Services - Farah Mom & Baby Care</title>
+    <link rel="icon" type="image/png" href="asset/logo1.png" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --terracotta: #e2725b;
+        --soft-terracotta: #fdf6f0;
+        --warm-beige: #f5e8d3;
+        --text-dark: #5d4037;
+        --text-light: #8d6e63;
+        --bg-light: #fdf6f0;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #ffffff;
+        color: var(--text-dark);
+        line-height: 1.6;
+        scroll-behavior: smooth;
+      }
+
+      .navbar {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(226, 114, 91, 0.1);
+        transition: all 0.3s ease;
+      }
+      .navbar.scrolled {
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+      }
+      .navbar-brand {
+        font-weight: 700;
+        color: var(--terracotta) !important;
+        font-size: 1.5rem;
+      }
+      .navbar-brand img {
+        height: 45px;
+        width: auto;
+        max-height: 50px;
+        transition: transform 0.3s ease;
+      }
+      .navbar-brand:hover img {
+        transform: scale(1.05);
+      }
+      .nav-link {
+        color: var(--text-light) !important;
+        font-weight: 500;
+        margin: 0 1rem;
+        transition: color 0.3s ease;
+      }
+      .nav-link:hover,
+      .nav-link.active {
+        color: var(--terracotta) !important;
+      }
+
+      /* Hero */
+      .hero-services {
+        background: linear-gradient(
+          135deg,
+          var(--soft-terracotta) 0%,
+          #fff 100%
+        );
+        padding: 4rem 0;
+        text-align: center;
+      }
+      .hero-services h1 {
+        font-size: 2.5rem;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 1rem;
+      }
+      .hero-services p {
+        color: var(--text-light);
+        font-size: 1.1rem;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      /* Section */
+      section {
+        padding: 4rem 1rem;
+      }
+      .section-title {
+        text-align: center;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 0.5rem;
+        font-size: 2rem;
+      }
+      .subtitle {
+        text-align: center;
+        color: var(--text-light);
+        margin-bottom: 3rem;
+        font-size: 1.1rem;
+      }
+
+      /* Tabs for Categories */
+      .nav-tabs {
+        border: none;
+        justify-content: center;
+        margin-bottom: 3rem;
+        flex-wrap: wrap;
+      }
+      .nav-tabs .nav-link {
+        border: none;
+        color: var(--text-light);
+        font-weight: 500;
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        background: transparent;
+        margin: 0 0.5rem;
+        transition: all 0.3s ease;
+        white-space: nowrap;
+      }
+      .nav-tabs .nav-link.active {
+        background: var(--terracotta);
+        color: white !important;
+        box-shadow: 0 4px 15px rgba(226, 114, 91, 0.3);
+      }
+      .nav-tabs .nav-link:hover {
+        color: var(--terracotta) !important;
+        background: rgba(226, 114, 91, 0.1);
+        transform: translateY(-2px);
+      }
+
+      /* Treatment Cards */
+      .treatment-card {
+        border: none;
+        border-radius: 20px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease;
+        overflow: hidden;
+        background: white;
+        height: 100%;
+      }
+      .treatment-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      }
+      .treatment-card i {
+        font-size: 2rem;
+        color: var(--terracotta);
+        margin-bottom: 1rem;
+      }
+      .treatment-card .card-body {
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        justify-content: center;
+      }
+      .treatment-card .card-title {
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 0.5rem;
+      }
+      .treatment-card .card-text {
+        color: var(--text-light);
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+      }
+      .btn-book {
+        background: var(--terracotta);
+        color: white;
+        border: none;
+        border-radius: 50px;
+        padding: 0.75rem 1.5rem;
+        font-weight: 500;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        display: block;
+        width: fit-content;
+        min-width: 220px;
+        margin: 2rem auto 1rem;
+        align-self: center;
+        margin-top: auto !important;
+      }
+
+      .btn-book:hover {
+        background: #d95a40;
+        color: white;
+        transform: scale(1.05);
+      }
+
+      /* Fade-in */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.6s ease-out;
+      }
+      .fade-in.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* CTA Booking */
+      .cta-booking {
+        background: linear-gradient(135deg, var(--terracotta) 0%, #d95a40 100%);
+        color: white;
+        text-align: center;
+        padding: 4rem 2rem;
+        border-radius: 20px;
+        margin: 4rem 1rem;
+      }
+      .cta-booking h2 {
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+      .cta-booking p {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+      }
+
+      /* Floating Buttons */
+      .wa-fab {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background: linear-gradient(45deg, #25d366, #128c7e);
+        color: white;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 34px;
+        box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+        z-index: 1000;
+        animation: pulse 2s infinite;
+        text-decoration: none !important;
+      }
+      .wa-fab:hover {
+        transform: scale(1.15);
+      }
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+        }
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero-services h1 {
+          font-size: 2rem;
+        }
+        .nav-tabs .nav-link {
+          padding: 0.75rem 1rem;
+          margin: 0.25rem;
+          font-size: 0.9rem;
+        }
+        .treatment-card .card-body {
+          padding: 1.5rem;
+        }
+        .btn-book {
+          width: 100%;
+          min-width: unset;
+          padding: 0.85rem 2rem;
+          margin: 1.5rem auto 1rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"
+          ><img src="asset/logo.png" alt=""
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#home">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#about">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#facility">Fasilitas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="our-services.html">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#booking">Booking</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Services -->
+    <section class="hero-services fade-in mt-5">
+      <div class="container">
+        <h1>Layanan Kami</h1>
+        <p>
+          Perawatan lembut dan profesional untuk ibu, bayi, dan keluarga. Pilih
+          kategori di bawah untuk detail lebih lanjut.
+        </p>
+      </div>
+    </section>
+
+    <!-- Tabs for Categories -->
+    <section class="container fade-in">
+      <ul class="nav nav-tabs" id="serviceTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link active"
+            id="baby-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#baby"
+            type="button"
+            role="tab"
+          >
+            Baby Treatment
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="kids-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#kids"
+            type="button"
+            role="tab"
+          >
+            Kids Treatment
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="mom-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#mom"
+            type="button"
+            role="tab"
+          >
+            Mom Treatment
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="yoga-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#yoga"
+            type="button"
+            role="tab"
+          >
+            Kelas Yoga & Parenting
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="package-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#package"
+            type="button"
+            role="tab"
+          >
+            Package Treatment
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="serviceTabContent">
+        <!-- Baby Tab -->
+        <div class="tab-pane fade show active" id="baby" role="tabpanel">
+          <div class="row">
+            <!-- 1. Baby Massage -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/baby_massage.JPG"
+                  class="card-img-top"
+                  alt="Baby Massage"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Baby Massage (0-12 Bulan)</h5>
+                  <p class="card-text">
+                    Pemeriksaan kesehatan & pijatan lembut dengan oil premium.
+                    Durasi: 30 menit. Harga mulai: Rp 100.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Baby Massage')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Pediatric Medical Massage Baby -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/pediatric_massage.JPG"
+                  class="card-img-top"
+                  alt="Pediatric Medical Massage Baby"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Pediatric Medical Massage For Baby (0-12 Bulan)
+                  </h5>
+                  <p class="card-text">
+                    Pijat untuk keluhan seperti kolik & konstipasi dengan
+                    essential oil. Durasi: 30 menit. Harga mulai: Rp 130.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Pediatric Medical Massage - Baby')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Baby Spa -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/baby_spa.JPG"
+                  class="card-img-top"
+                  alt="Baby Spa"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Baby Spa (3-10 Bulan)</h5>
+                  <p class="card-text">
+                    Massage + gym + swim di air hangat. Durasi: 60 menit. Harga
+                    mulai: Rp 185.000
+                  </p>
+                  <button class="btn btn-book" onclick="bookNow('Baby Spa')">
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Bubble Bath -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/bubble_bath.JPG"
+                  class="card-img-top"
+                  alt="Bubble Bath"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Bubble Bath (10 Bulan - 5 Tahun)</h5>
+                  <p class="card-text">
+                    Mandi busa dengan mainan seru untuk relaksasi & motorik.
+                    Durasi: 30 menit. Harga mulai: Rp 130.000
+                  </p>
+                  <button class="btn btn-book" onclick="bookNow('Bubble Bath')">
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Baby Body Mask -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/body_mask.JPG"
+                  class="card-img-top"
+                  alt="Baby Body Mask"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Baby Body Mask (3-12 Bulan)</h5>
+                  <p class="card-text">
+                    Masker organik untuk motorik & kulit. Durasi: 30 menit.
+                    Harga mulai: Rp 90.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Baby Body Mask')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6. Baby Hair Cut -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/haircut.JPG"
+                  class="card-img-top"
+                  alt="Baby Hair Cut"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Baby Hair Cut (0-12 Bulan)</h5>
+                  <p class="card-text">
+                    Cukur rambut botak/gundul aman. Durasi: 15-20 menit. Harga
+                    mulai: Rp 90.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Baby Hair Cut')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7. Tindik Telinga + Anting -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/tindik_telinga.JPG"
+                  class="card-img-top"
+                  alt="Tindik Telinga Bayi"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Tindik Telinga + Pasang Anting (0-5 Bulan)
+                  </h5>
+                  <p class="card-text">
+                    Proses aman dengan jarum steril. Durasi: 20-30 menit. Harga
+                    mulai: Rp 100.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Tindik Telinga + Pasang Anting')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8. Baby Bath -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/baby_bath.JPG"
+                  class="card-img-top"
+                  alt="Baby Bath"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Baby Bath (0-12 Bulan)</h5>
+                  <p class="card-text">
+                    Mandi setelah treatment. Durasi: 15 menit. Harga mulai: Rp
+                    40.000 (wajib dengan treatment lain)
+                  </p>
+                  <button class="btn btn-book" onclick="bookNow('Baby Bath')">
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kids Tab -->
+        <div class="tab-pane fade" id="kids" role="tabpanel">
+          <div class="row">
+            <!-- 1. Kids Massage -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/kid_massage.JPG"
+                  class="card-img-top"
+                  alt="Kids Massage"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Kids Massage (1-10 Tahun)</h5>
+                  <p class="card-text">
+                    Pijatan lembut seluruh badan. Durasi: 30 menit. Harga mulai:
+                    Rp 90.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Kids Massage')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Pediatric Medical Massage For Kids -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/pediatric_massage_kid.JPG"
+                  class="card-img-top"
+                  alt="Pediatric Medical Massage Kids"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Pediatric Medical Massage For Kids (1-10 Tahun)
+                  </h5>
+                  <p class="card-text">
+                    Pijat untuk keluhan anak dengan essential oil. Durasi: 30
+                    menit. Harga mulai: Rp 120.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Pediatric Medical Massage - Kids')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Kids Body Mask -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/kid_body_mask.JPG"
+                  class="card-img-top"
+                  alt="Kids Body Mask"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Kids Body Mask (1-10 Tahun)</h5>
+                  <p class="card-text">
+                    Masker organik untuk motorik & kreativitas. Durasi: 30
+                    menit. Harga mulai: Rp 80.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Kids Body Mask')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- AKHIR KIDS TAB -->
+
+        <!-- Mom Tab -->
+        <div class="tab-pane fade" id="mom" role="tabpanel">
+          <div class="row">
+            <!-- 1. Pregnancy Massage -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/mom_pregnancy_massage.JPG"
+                  class="card-img-top"
+                  alt="Pregnancy Massage"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Pregnancy Massage (18-41 Minggu)</h5>
+                  <p class="card-text">
+                    Mengurangi keluhan ketidaknyamanan ibu hamil, dilakukan oleh
+                    bidan bersertifikasi Durasi: 60 menit. Harga mulai: Rp
+                    180.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Pregnancy Massage')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Totok Wajah & Masker Wajah -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/mom_totok_wajah.JPG"
+                  class="card-img-top"
+                  alt="Totok Wajah"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Totok Wajah & Masker Wajah</h5>
+                  <p class="card-text">
+                    Perawatan kecantikan aman untuk ibu hamil & menyusui.
+                    Durasi: 30 menit. Harga mulai: Rp 75.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Totok Wajah & Masker Wajah')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Gelombang Cinta Massage -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/gelombang_cinta.JPG"
+                  class="card-img-top"
+                  alt="Gelombang Cinta Massage"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Gelombang Cinta Massage (37-41 Minggu)
+                  </h5>
+                  <p class="card-text">
+                    Induksi alami untuk mempersiapkan persalinan. Durasi: 45
+                    menit. Harga mulai: Rp 135.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Gelombang Cinta Massage')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Mom Serenity Massage (Pijat Nifas) -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/mom_pijat_nifas.JPG"
+                  class="card-img-top"
+                  alt="Pijat Nifas"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Mom Serenity Massage (Pijat Nifas)</h5>
+                  <p class="card-text">
+                    Pijat nifas untuk pemulihan pasca melahirkan. Durasi: 60-90
+                    menit. Harga mulai: Rp 150.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Mom Serenity Massage')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Foot Spa -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/mom_foot_spa.JPG"
+                  class="card-img-top"
+                  alt="Foot Spa"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Foot Spa</h5>
+                  <p class="card-text">
+                    Rendaman kaki hangat untuk meredakan pegal. Durasi: 15-20
+                    menit. Harga mulai: Rp 40.000 (wajib dengan treatment lain)
+                  </p>
+                  <button class="btn btn-book" onclick="bookNow('Foot Spa')">
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6. Lactation Massage -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/mom_lactation_massage.JPG"
+                  class="card-img-top"
+                  alt="Lactation Massage"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Lactation Massage (1 Hari - 24 Bulan Pasca Persalinan)
+                  </h5>
+                  <p class="card-text">
+                    Pijat oksitosin & breast care untuk kelancaran ASI. Durasi:
+                    45 menit. Harga mulai: Rp 135.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Lactation Massage')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7. Masker Payudara -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/masker_payudara.JPG"
+                  class="card-img-top"
+                  alt="Masker Payudara"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Masker Payudara</h5>
+                  <p class="card-text">
+                    Masker khusus untuk membantu kelancaran ASI. Durasi: 15-20
+                    menit. Harga mulai: Rp 35.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Masker Payudara')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8. Pemeriksaan Gula Darah -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/mom_cek_gula_darah.JPG"
+                  class="card-img-top"
+                  alt="Cek Gula Darah"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Pemeriksaan Gula Darah</h5>
+                  <p class="card-text">
+                    Cek kesehatan dasar (wajib dengan treatment lain). Harga: Rp
+                    25.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Pemeriksaan Gula Darah')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 9. Pemeriksaan Kolesterol -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/mom_cek_kolestrol.JPG"
+                  class="card-img-top"
+                  alt="Cek Kolesterol"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Pemeriksaan Kolesterol</h5>
+                  <p class="card-text">
+                    Cek kesehatan dasar (wajib dengan treatment lain). Harga: Rp
+                    35.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Pemeriksaan Kolesterol')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 10. Pemeriksaan Asam Urat -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/mom_cek_asam_urat.JPG"
+                  class="card-img-top"
+                  alt="Cek Asam Urat"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Pemeriksaan Asam Urat</h5>
+                  <p class="card-text">
+                    Cek kesehatan dasar (wajib dengan treatment lain). Harga: Rp
+                    25.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Pemeriksaan Asam Urat')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- AKHIR MOM TAB -->
+
+        <!-- Yoga dan parenting tab -->
+        <div class="tab-pane fade" id="yoga" role="tabpanel">
+          <div class="row">
+            <!-- 1. Kelas Senam Hamil -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/senam_hamil.JPG"
+                  class="card-img-top"
+                  alt="Kelas Senam Hamil"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Kelas Senam Hamil (27-41 Minggu)</h5>
+                  <p class="card-text">
+                    Senam + pemeriksaan + sharing session. Durasi: 1 Jam 15
+                    menit. Harga mulai: Rp 65.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Kelas Senam Hamil')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 2. Senam Hamil Private -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/prenatal_yoga.JPG"
+                  class="card-img-top"
+                  alt="Senam Hamil Private"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Senam Hamil Private (27-41 Minggu)</h5>
+                  <p class="card-text">
+                    Senam intimate satu lawan satu + pemeriksaan. Durasi: 1 jam
+                    15 menit. Harga mulai: Rp 150.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Senam Hamil Private')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. Senam Hamil Private With Bestie -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/senam_hamil_with_bestie.JPG"
+                  class="card-img-top"
+                  alt="Senam Hamil With Bestie"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Senam Hamil Private With Bestie (27-41 Minggu)
+                  </h5>
+                  <p class="card-text">
+                    Senam berdua bareng sahabat hamil. Durasi: 1 jam 15 menit.
+                    Harga mulai: Rp 280.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Senam Hamil Private With Bestie')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 4. Prenatal Gentle Yoga Private -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/senam_hamil_private.JPG"
+                  class="card-img-top"
+                  alt="Prenatal Gentle Yoga Private"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Prenatal Gentle Yoga Private (13-41 Minggu)
+                  </h5>
+                  <p class="card-text">
+                    Yoga privat khusus ibu hamil. Durasi: 1 jam 15 menit. Harga
+                    mulai: Rp 465.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Prenatal Gentle Yoga Private')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 5. Prenatal Gentle Yoga Private With Bestie -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/prenatal_yoga_bestie.JPG"
+                  class="card-img-top"
+                  alt="Prenatal Yoga With Bestie"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Prenatal Gentle Yoga Private With Bestie (13-41 Minggu)
+                  </h5>
+                  <p class="card-text">
+                    Yoga berdua bareng teman hamil. Durasi: 1 jam 15 menit.
+                    Harga mulai: Rp 295.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="
+                      bookNow('Prenatal Gentle Yoga Private With Bestie')
+                    "
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 6. Prenatal Couple Yoga Private -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/yoga_couple.JPG"
+                  class="card-img-top"
+                  alt="Prenatal Couple Yoga"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Prenatal Couple Yoga Private (13-41 Minggu)
+                  </h5>
+                  <p class="card-text">
+                    Yoga romantis bareng suami. Durasi: 1 jam 15 menit. Harga
+                    mulai: Rp 295.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Prenatal Couple Yoga Private')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7. Kelas Prenatal Gentle Yoga -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/kelas_prenatal_yoga.JPG"
+                  class="card-img-top"
+                  alt="Kelas Prenatal Yoga"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">
+                    Kelas Prenatal Gentle Yoga (13-41 Minggu)
+                  </h5>
+                  <p class="card-text">
+                    Kelas yoga reguler untuk ibu hamil. Durasi: 1 jam 15 menit.
+                    Harga mulai: Rp 90.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Kelas Prenatal Gentle Yoga')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8. Beginner Parenting Private Course -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/new_parenting.JPG"
+                  class="card-img-top"
+                  alt="Beginner Parenting Course"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Beginner Parenting Private Course</h5>
+                  <p class="card-text">
+                    Kursus perawatan bayi baru lahir (private). Durasi: 2 Jam.
+                    Harga mulai: Rp 250.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Beginner Parenting Private Course')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 9. Birthing Essentials Private Class -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/birthing_essentials_private_class.JPG"
+                  class="card-img-top"
+                  alt="Birthing Essentials Class"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Birthing Essentials Private Class</h5>
+                  <p class="card-text">
+                    Persiapan persalinan alami & gentle birth. Durasi: 90 menit.
+                    Harga mulai: Rp 200.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Birthing Essentials Private Class')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 10. Comprehensive Course -->
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <img
+                  src="asset/treatment/comprehensive_training.JPG"
+                  class="card-img-top"
+                  alt="Comprehensive Course"
+                />
+                <div class="card-body">
+                  <h5 class="card-title">Comprehensive Course</h5>
+                  <p class="card-text">
+                    Gabungan parenting + birthing essentials. Durasi: 180 menit.
+                    Harga mulai: Rp 400.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Comprehensive Course')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- AKHIR YOGA & PARENTING TAB -->
+
+        <!-- Package Tab -->
+        <div class="tab-pane fade" id="package" role="tabpanel">
+          <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Happy Baby Package (3-12 Bulan)</h5>
+                  <p class="card-text">
+                    Baby Massage + Body Mask. Durasi: 60 menit. Harga mulai: Rp
+                    185.000 + FREE Dimandikan
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Happy Baby Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Baby Glow Up Package (3-12 Bulan)</h5>
+                  <p class="card-text">
+                    Baby Massage + Hair Cut + Body Mask. Durasi: 90 menit. Harga
+                    mulai: Rp 265.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Baby Glow Up Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">
+                    Baby/Kids Brave Package (10 Bulan-10 Tahun)
+                  </h5>
+                  <p class="card-text">
+                    Massage + Bubble Bath. Durasi: 60 menit. Harga mulai: Rp
+                    170.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Baby/Kids Brave Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">
+                    Baby / Kids Sensory Play Package (10 Bulan-10 Tahun)
+                  </h5>
+                  <p class="card-text">
+                    Massage + Body Mask + Bubble Bath. Durasi: 90 menit. Harga
+                    mulai: Rp 255.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Baby / Kids Sensory Play Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Happy Kids Package (1-10 Tahun)</h5>
+                  <p class="card-text">
+                    Kids Massage + Body Mask + Bubble Bath. Durasi: 90 menit.
+                    Harga mulai: Rp 160.000 + FREE Dimandikan
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Happy Kids Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">
+                    Baby Spa+ (Pediatric Medical Massage - Baby Gym - Baby Swim)
+                  </h5>
+                  <p class="card-text">
+                    Kombinasi lengkap spa medis. Durasi: 60 menit. Harga mulai:
+                    Rp 205.000
+                  </p>
+                  <button class="btn btn-book" onclick="bookNow('Baby Spa+')">
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Ayudia Package</h5>
+                  <p class="card-text">
+                    Pregnancy Massage + Totok & Masker Wajah. Durasi: 90 menit.
+                    Harga mulai: Rp 255.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Ayudia Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Aurellia Package</h5>
+                  <p class="card-text">
+                    Pregnancy Massage + Body Scrub/Lulur. Durasi: 90 menit.
+                    Harga mulai: Rp 260.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Aurellia Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Yasmin Package</h5>
+                  <p class="card-text">
+                    Pregnancy Massage + Totok Wajah + Masker + Foot Spa. Durasi:
+                    105 menit. Harga mulai: Rp 330.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Yasmin Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Danita Package</h5>
+                  <p class="card-text">
+                    Pregnancy Massage + Body Scrub + Totok & Masker Wajah.
+                    Durasi: 120 menit. Harga mulai: Rp 350.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Danita Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Lily Package</h5>
+                  <p class="card-text">
+                    Pregnancy Massage + Body Scrub/Lulur + Totok & Masker + Foot
+                    Spa. Durasi: 135 menit. Harga mulai: Rp 410.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Lily Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Erina Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas + Laktasi + Totok & Masker + Masker Payudara.
+                    Durasi: 150 menit. Harga mulai: Rp 460.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Erina Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Fahara Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas & Laktasi. Durasi: 90 menit. Harga mulai: Rp
+                    325.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Fahara Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Gamila Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas + Laktasi + Totok & Masker + Foot Spa + Masker
+                    Payudara. Durasi: 165 menit. Harga mulai: Rp 515.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Gamila Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Diana Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas + Laktasi + Totok & Masker Wajah. Durasi: 165
+                    menit. Harga mulai: Rp 480.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Diana Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Nadine Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas + Totok Wajah + Masker + Foot Spa. Durasi: 110
+                    menit. Harga mulai: Rp 365.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Nadine Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Ariana Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas + Laktasi + Masker Payudara. Durasi: 120 menit.
+                    Harga mulai: Rp 310.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Ariana Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Tasya Package</h5>
+                  <p class="card-text">
+                    Pijat Laktasi + Totok & Masker Wajah. Durasi: 90 menit.
+                    Harga mulai: Rp 220.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Tasya Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Amira Package</h5>
+                  <p class="card-text">
+                    Pijat Laktasi + Totok & Masker + Masker Payudara. Durasi: 90
+                    menit. Harga mulai: Rp 185.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Amira Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Yumna Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas + Totok & Masker Wajah. Durasi: 90 menit. Harga
+                    mulai: Rp 300.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Yumna Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Selena Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas & Body Scrub. Durasi: 90 menit. Harga mulai: Rp
+                    400.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Selena Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Tiffany Package</h5>
+                  <p class="card-text">
+                    Pijat Nifas + Laktasi + Totok & Masker. Durasi: 135 menit.
+                    Harga mulai: Rp 230.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Tiffany Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Jessica Package</h5>
+                  <p class="card-text">
+                    Pijat Laktasi + Masker Payudara. Durasi: 60 menit. Harga
+                    mulai: Rp 225.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Jessica Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Moby Package</h5>
+                  <p class="card-text">
+                    Baby Massage & Pijat Nifas. Durasi: 90 menit. Harga mulai:
+                    Rp 270.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Moby Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Moba Package</h5>
+                  <p class="card-text">
+                    Baby Massage & Pijat Laktasi. Durasi: 75 menit. Harga mulai:
+                    Rp 230.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Moba Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Zara Package</h5>
+                  <p class="card-text">
+                    4x Senam Hamil Private + 1x Beginner Parenting. Harga mulai:
+                    Rp 835.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Zara Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Zully Package</h5>
+                  <p class="card-text">
+                    4x Senam Hamil + 1x Birthing Essentials. Harga mulai: Rp
+                    750.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Zully Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Zada Package</h5>
+                  <p class="card-text">
+                    4x Prenatal Gentle Yoga Private + 1x Beginner Parenting.
+                    Harga mulai: Rp 1.275.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Zada Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4">
+              <div class="card treatment-card">
+                <div class="card-body">
+                  <i class="fa-solid fa-gift"></i>
+                  <h5 class="card-title">Zayn Package</h5>
+                  <p class="card-text">
+                    4x Prenatal Gentle Yoga + 1x Birthing Essentials. Harga
+                    mulai: Rp 1.200.000
+                  </p>
+                  <button
+                    class="btn btn-book"
+                    onclick="bookNow('Zayn Package')"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tombol ke halaman rekomendasi khusus -->
+    <div class="text-center mb-5">
+      <div
+        class="bg-light rounded-4 p-4 shadow-sm"
+        style="
+          border: 2px solid var(--terracotta);
+          max-width: 720px;
+          margin: 0 auto;
+        "
+      >
+        <h5 class="fw-semibold mb-3" style="color: var(--terracotta)">
+          Bingung pilih treatment yang cocok untuk Bunda/si Kecil?
+        </h5>
+
+        <p class="text-muted mb-4" style="font-size: 1.05rem">
+          Jawab beberapa pertanyaan sederhana, kami bantu rekomendasikan
+          treatment terbaik sesuai usia, kondisi, dan kebutuhan Anda.
+        </p>
+
+        <a href="survey-FMBC/index.html" class="btn btn-book btn-lg px-5 py-3">
+          Mulai Dapatkan Rekomendasi
+        </a>
+      </div>
+    </div>
+
+    <!-- CTA Booking -->
+    <section class="cta-booking fade-in">
+      <div class="container">
+        <h2>Siap Memulai Perawatan?</h2>
+        <p>Hubungi kami sekarang untuk reservasi mudah dan cepat.</p>
+        <a
+          class="btn btn-light btn-lg px-5 py-3"
+          href="https://wa.me/628128415338?text=Hallo%20admin,%20saya__(Nama)%20dari__%20(lokasi%20rumah)%20mau
+%20reservasi_(di%20klinik%20FMBC%20/%20dirumah%20saya)%20treatment_%20tanggal__%20jam_%20.Apakah%20bisa?%20"
+          target="_blank"
+        >
+          <i class="fab fa-whatsapp"></i>&nbsp;Reservasi Sekarang
+        </a>
+      </div>
+    </section>
+
+    <!-- Floating Buttons -->
+    <div class="float-btn">
+      <a
+        href="https://wa.me/628128415338?text=Hallo%20admin,%20saya__(Nama)%20dari__%20(lokasi%20rumah)%20mau
+%20reservasi_(di%20klinik%20FMBC%20/%20dirumah%20saya)%20treatment_%20tanggal__%20jam_%20.%20Apakah%20bisa?%20Saya%20dapat%20kontak%20ini%20dari%20https://farahmombabycare.com"
+        class="wa-fab"
+        target="_blank"
+      >
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Navbar scroll effect
+      window.addEventListener("scroll", function () {
+        const navbar = document.querySelector(".navbar");
+        if (window.scrollY > 50) navbar.classList.add("scrolled");
+        else navbar.classList.remove("scrolled");
+      });
+
+      // Fade-in animation
+      const fadeEls = document.querySelectorAll(".fade-in");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("show");
+          });
+        },
+        { threshold: 0.1 },
+      );
+      fadeEls.forEach((el) => observer.observe(el));
+
+      // Book Now function
+      function bookNow(treatment) {
+        const message = `Hallo admin, saya__(Nama) dari __(lokasi rumah) mau
+reservasi _(di klinik FMBC / dirumah ) saya ingin treatment ${treatment} tanggal __ jam_ . Apakah bisa? Saya dapat kontak ini dari https://farahmombabycare.com`;
+        window.open(
+          `https://wa.me/628128415338?text=${encodeURIComponent(message)}`,
+          "_blank",
+        );
+      }
+    </script>
+    <!-- Di our-services.html, tambah ini sebelum </body> -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var hash = window.location.hash;
+        if (hash) {
+          var tabButton = document.querySelector(
+            'button[data-bs-toggle="tab"][data-bs-target="' + hash + '"]',
+          );
+          if (tabButton) {
+            var tab = new bootstrap.Tab(tabButton);
+            tab.show();
+          }
+          setTimeout(function () {
+            var targetElement = document.querySelector(hash);
+            if (targetElement) {
+              targetElement.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+              });
+            }
+          }, 300);
+        }
+      });
+    </script>
+  </body>
+</html>
